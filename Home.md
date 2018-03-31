@@ -1,19 +1,46 @@
 Welcome to the sqaod wiki!
 
-Alpha release is planned in this month. (2018 May).
+**Alpha release is planned in this month. (2018 May).**
 
 Sqaod is a collection of solvers for simulated quantum annealing.
 
 Currently solvers shown below have been implemented.
 - Brute-force searcher<BR>
-  Getting combinations of bits(spins) for a given QUBO by evaluating all combination of bits(spins).
+  Carrying out brute-force search for every combination of bits to get a strict solution for a given QUBO.
 - Simulated quantum annealing.<BR>
-  Quantum Monte-Carlo annealer.
+  Carrying out simulated quantum annealing to get a solution of a given QUBO.
 
-Implementations are available for language/devices shown below:
-- python : simple implementation to see algorithm.
-- CPU    : CPU-based solvers, parallelized and accelerated with OpenMP.
-- CUDA   : CUDA-based solvers, parallelized and accelerated by CUDA.
+### Graph
 
-All solvers are callable from python 2.7 and 3.3 or later.
-CPU/CUDA solvers are implemented by using C++11.
+Solvers are provided for 2 graph types shown below. Graph-specific optimizations are applied to each solver.
+- Dense graph<BR>
+- Bipartite graph<BR>
+
+### Python
+
+All solvers are callable from python 2.7 and python 3.3 or later.
+  
+### Implementation
+
+Implementations are available for language/devices shown in the table below:
+
+| language | package    | description |
+| ----     | ----       | ----        |
+| python   | sqaod.py   | Provided to show agorithm. |
+| CPU      | sqaod.cpu  | CPU-based solvers, parallelized and accelerated by OpenMP. |
+| CUDA     | sqaod.cuda | GPU solvers, parallelized and accelerated by CUDA. |
+
+
+
+### Examples
+Please visit [example](https://github.com/shinmorino/sqaod/tree/master/sqaodpy/example) directory.  The 4 examples are provided.<BR>
+
+| File name | graph | algorithm |
+|----|----|----|
+| dense_graph_annealer.py     | dense graph | simulated quantum annealing |
+| bipartite_graph_annealer.py | bipartite graph | simulated quantum annealing |
+| dense_graph_bf_searcher.py  | dense graph | brute-force searcher |
+| bipartite_graph_bf_searcher.py | bipartite graph | brute-force searcher |
+
+
+
