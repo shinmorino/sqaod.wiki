@@ -26,9 +26,10 @@ You can specify other accelerated BLAS libraries such as libopenblas or libatlas
 
 ### 3. Clone sqaod repository and external repositories.
 
-Run the clone_3rdparty.sh script to clone eigen and cub.
+Cloning sqaod repository and run the clone_3rdparty.sh script to clone eigen and cub.
 ~~~
-# at the top level direcctory of sqaod.
+$ git clone https://shinmorino.github.com/sqaod.git
+$ cd sqaod
 $ ./clone_3rdparty.sh
 ~~~
 
@@ -36,8 +37,7 @@ $ ./clone_3rdparty.sh
 
 Run the instruction below.
 ~~~
-$ git clone https://shinmorino.github.com/sqaod.git
-$ cd sqaod
+# at the top level direcctory of sqaod.
 $ ./configure --with-blas --enable-cuda
 $ make
 $ make install
