@@ -24,7 +24,7 @@ $ apt-get install automake autoconf libtool libblas-dev
 **Note:** Sqaod utilizes BLAS library, and libblas-dev is installed in the above instruction.<BR>
 You can specify other accelerated BLAS libraries such as libopenblas or libatlas instead of libblas-dev.
 
-### 3. Clone sqaod repository, and clone external repositories.
+### 3. Clone sqaod repository and external repositories.
 
 Run the clone_3rdparty.sh script to clone eigen and cub.
 ~~~
