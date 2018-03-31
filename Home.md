@@ -1,18 +1,21 @@
-Welcome to the sqaod wiki!
+## Welcome to the sqaod wiki!
+
 
 **Alpha release is planned in this month. (2018 May).**
 
 Sqaod is a collection of solvers for simulated quantum annealing.
 
-Currently solvers shown below have been implemented.
+### Algorithm
+
+Currently 2 algorithms have been implemented.
 - Brute-force searcher<BR>
   Carrying out brute-force search for every combination of bits to get a strict solution for a given QUBO.
 - Simulated quantum annealing.<BR>
   Carrying out simulated quantum annealing to get a solution of a given QUBO.
 
-### Graph
+### Graph structure
 
-Solvers are provided for 2 graph types shown below. Graph-specific optimizations are applied to each solver.
+Solvers are provided for 2 graph types. Graph-specific optimizations are applied to each solver.
 - Dense graph<BR>
 - Bipartite graph<BR>
 
