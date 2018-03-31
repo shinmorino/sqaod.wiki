@@ -1,14 +1,17 @@
 ### OS
 
-Sqaod is developed on Ubuntu 16.04, and the build instruction is on Ubuntu 16.04.<BR>
-But sqaod does not use distribution-specific features, and should run on other common Linux distributions..
+Sqaod is developed on Ubuntu 16.04, and the build instruction on this page is for Ubuntu 16.04.<BR>
+But sqaod does not use distribution-specific features, thus, it should run on other common Linux distributions.
 
-### 1. Install cuda-toolkit (If you run CUDA-based solvers.)
+### 1. Install cuda-toolkit (If you need to run CUDA-based solvers.)
 Please visit [CUDA downloads](https://developer.nvidia.com/cuda-downloads), and download 'deb(network)' or 'deb(local)' package.  The following is an example to install CUDA toolkit with the deb(network) package.
 ~~~
  $ sudo dpkg -i cuda-repo-ubuntu1604_9.1.85-1_amd64.deb
  $ sudo apt-key adv --fetch-keys http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1604/x86_64/7fa2af80.pub
  $ sudo apt-get update
+  # installing full set of CUDA.
+ $ sudo apt--get install cuda
+ # or if you only build sqoad wihtout running. (Build on a PC without GPU.)
  $ sudo apt--get install cuda-toolkit
 ~~~
 
@@ -18,7 +21,18 @@ Please visit [CUDA downloads](https://developer.nvidia.com/cuda-downloads), and 
 $ apt-get install automake autoconf libtool libblas-dev
 ~~~
 
-### 3. Clone sqaod repository, configure and build.
+**Note:** Sqaod utilizes BLAS library, and libblas-dev is installed in the above instruction.<BR>
+You can specify other accelerated BLAS libraries such as libopenblas or libatlas instead of libblas-dev.
+
+### 3. Clone sqaod repository, and clone external repositories.
+
+Run the clone_3rdparty.sh script to clone eigen and cub.
+~~~
+# at the top level direcctory of sqaod.
+$ ./clone_3rdparty.sh
+~~~
+
+### 4. Configure and build.
 
 Run the instruction below.
 ~~~
@@ -29,14 +43,17 @@ $ make
 $ make install
 ~~~
 
-The following is configure options.<BR>
+The following options are available for the configure script.<BR>
 ~~~
   --with-blas : (default) true.<BR>
     Enable blas library.<BR>
 
-  --enable-cuda<=cuda-prefix> : (default) false.<BR>    
-    If you want explicitly specify version, give cuda-prefix as an argument.
-    ex.  ./configure --enable-cuda=/usr/local/cuda-9.1
+  --enable-cuda<=cuda-prefix> : (default) false.<BR>
+    The default value of cuda-prefix is '/usr/local/cuda'.
+    If you want explicitly specify CUDA version, specify full path of CUDA toolkit dir.
+    Below is an example to specify CUDA 9.1.
+
+    $ ./configure --enable-cuda=/usr/local/cuda-9.1
 ~~~
 
 If you want to specify SIMD options, use CFLAGS.
@@ -51,10 +68,11 @@ If you want to specify SIMD options, use CFLAGS.
 C-extensions and python packages are built for the python version currently used.<BR>
 The following instruction is for python 2.7.
 
-To build, run the following commands at sqaod top-level library.
+To build, run the following commands.
 ~~~
 $ apt-get install python-dev
 $ pip install numpy setuptools
+# at the top-level directory of sqaod.
 $ ./buid_py.sh
 ~~~
 
