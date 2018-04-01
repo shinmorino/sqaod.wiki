@@ -46,8 +46,8 @@ $ make install
 
 The following options are available for the configure script.<BR>
 ~~~
-  --with-blas : (default) true.<BR>
-    Enable blas library.<BR>
+  --with-blas : (default) true.
+    Enable blas library.
 
   --enable-cuda<=cuda-prefix> : (default) false.<BR>
     The default value of cuda-prefix is '/usr/local/cuda'.
