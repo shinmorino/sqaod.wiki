@@ -80,5 +80,5 @@ $ ./buid_py.sh
 The binary distribution is created in sqaod/sqaodpy/dist.<BR>
 To install, use pip.
 ~~~
-$ pip install sqaodpy/dist/sqaod-0.1.dev0-cp27-cp27mu-linux_x86_64.whl
+$ pip install sqaodpy/dist/sqaod-0.1.dev0-cp27-cp27mu-manylinux1_x86_64.whl
 ~~~
