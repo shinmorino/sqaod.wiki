@@ -1,7 +1,7 @@
 ## Welcome to the sqaod wiki!
 
 
-**Alpha release is planned in this month. (2018 May).**
+**Alpha1 has been released (Apr 7th, 2018).**
 
 Sqaod is a collection of solvers for simulated quantum annealing.
 
@@ -27,11 +27,11 @@ All solvers are callable from python 2.7 and python 3.3 or later.
 
 Implementations are available for language/devices shown in the table below:
 
-| language | package    | description |
-| ----     | ----       | ----        |
-| python   | sqaod.py   | Provided to show agorithm. |
-| CPU      | sqaod.cpu  | CPU-based solvers, parallelized and accelerated by OpenMP. |
-| CUDA     | sqaod.cuda | GPU solvers, parallelized and accelerated by CUDA. |
+| language | python package | description |
+| ----     | ----           | ----        |
+| python   | sqaod.py       | Provided to show agorithm. |
+| CPU      | sqaod.cpu      | CPU-based solvers, parallelized and accelerated by OpenMP. |
+| CUDA     | sqaod.cuda     | GPU solvers, parallelized and accelerated by CUDA. |
 
 
 
