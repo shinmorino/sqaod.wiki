@@ -1,7 +1,13 @@
 ## Welcome to the sqaod wiki!
 
 
-**Alpha1 has been released (Apr 7th, 2018).**
+**Alpha2 has been released (Apr 22nd, 2018).**
+
+- important fixes and updates: 
+  - Fixed: In alpha1, CPU/CUDA annealers with FP32 did not work due to incorrect numerical type conversion in python c-extension. In alpha2, this issue has been fixed and tested.
+  - API change : set_x() is used to set initial bit vectors to annealers in alpha1. In alpha2, set_q() is used intead. The set_q() accepts one spin vector or an array of spin vectors.
+  - Several fixes in python code and c-extensions.
+  - Current versions are 1.0.1 for debs and 1.0.1a2 for whl in pypi.
 
 Sqaod is a collection of solvers for simulated quantum annealing.
 
