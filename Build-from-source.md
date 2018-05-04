@@ -39,6 +39,7 @@ $ ./clone_3rdparty.sh
 Run the instruction below.
 ~~~
 # at the top level direcctory of sqaod.
+$ ./autogen.sh  # installing build dependencies and generating build files with GNU autotools.
 $ ./configure --with-blas --enable-cuda
 $ make
 $ make install
