@@ -12,7 +12,7 @@ This instruction is for CUDA 9.1, and **CUDA version 9.0 or later** is required.
  $ sudo apt-get update
   # installing full set of CUDA.
  $ sudo apt--get install cuda
- # or if you only build sqoad wihtout running. (Build on a PC without GPU.)
+ # or install cuda-toolkit only if you want to build sqoad on a PC without NVIDIA GPU(s).
  $ sudo apt--get install cuda-toolkit
 ~~~
 
@@ -23,7 +23,7 @@ $ apt-get install automake autoconf libtool libblas-dev
 ~~~
 
 **Note:** Sqaod utilizes BLAS library, and libblas-dev is installed in the above instruction.<BR>
-You can specify other accelerated BLAS libraries such as libopenblas or libatlas instead of libblas-dev.
+You can utilize other accelerated BLAS libraries such as libopenblas or libatlas instead of libblas-dev.
 
 ### 3. Clone sqaod repository and external repositories.
 
@@ -38,7 +38,7 @@ $ ./clone_3rdparty.sh
 
 Run the instruction below.
 ~~~
-# at the top level direcctory of sqaod.
+# at the top level directory of sqaod.
 $ ./autogen.sh  # installing build dependencies and generating build files with GNU autotools.
 $ ./configure --with-blas --enable-cuda
 $ make
