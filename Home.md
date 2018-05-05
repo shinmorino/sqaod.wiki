@@ -1,7 +1,9 @@
 ## Welcome to the sqaod wiki!
 
 
-**Alpha2 has been released (Apr 22nd, 2018).**
+**Beta1 has been released (May 4th, 2018).**
+
+The current contents are for Alaph2, and are going to be updated to Beta1 soon.
 
 - important fixes and updates: 
   - Fixed: In alpha1, CPU/CUDA annealers with FP32 did not work due to incorrect numerical type conversion in python c-extension. In alpha2, this issue has been fixed and tested.
