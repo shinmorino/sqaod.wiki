@@ -1,6 +1,6 @@
 ## Welcome to the sqaod wiki!
 
-# Beta2 has been released (Jul 1th, 2018).
+### Beta2 has been released (Jul 1th, 2018).
 
 Sqaod is a collection of solvers for simulated quantum annealing.
 
