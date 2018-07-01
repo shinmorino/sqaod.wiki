@@ -1,6 +1,7 @@
 ## Welcome to the sqaod wiki!
 
-** Beta2 has been released (Jul 1th, 2018).**
+**Beta2 has been released (Jul 1th, 2018). **
+
 The next release is version 1.0.
 Implementations have been done, and only bugfixes will be applied.
 
