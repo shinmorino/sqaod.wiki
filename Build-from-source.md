@@ -19,11 +19,8 @@ This instruction is for CUDA 9.1, and **CUDA version 9.0 or later** is required.
 ### 2. Install dependencies 
 
 ~~~
-$ apt-get install automake autoconf libtool libblas-dev
+$ apt-get install automake autoconf libtool
 ~~~
-
-**Note:** Sqaod utilizes BLAS library, and libblas-dev is installed in the above instruction.<BR>
-You can utilize other accelerated BLAS libraries such as libopenblas or libatlas instead of libblas-dev.
 
 ### 3. Clone sqaod repository and external repositories.
 
@@ -40,16 +37,13 @@ Run the instruction below.
 ~~~
 # at the top level directory of sqaod.
 $ ./autogen.sh  # installing build dependencies and generating build files with GNU autotools.
-$ ./configure --with-blas --enable-cuda
+$ ./configure --enable-cuda
 $ make
 $ make install
 ~~~
 
 The following options are available for the configure script.<BR>
 ~~~
-  --with-blas : (default) true.
-    Enable blas library.
-
   --enable-cuda<=cuda-prefix> : (default) false.<BR>
     The default value of cuda-prefix is '/usr/local/cuda'.
     If you want explicitly specify CUDA version, specify full path of CUDA toolkit dir.
@@ -58,10 +52,10 @@ The following options are available for the configure script.<BR>
     $ ./configure --enable-cuda=/usr/local/cuda-9.1
 ~~~
 
-If you want to specify SIMD options, use CFLAGS.
+If you want to specify SIMD options, use SIMD_OPT env var.
 ~~~
- $ export CFLAGS='-mavx2 -O2'
- $ ./configure --with-blas ...
+ $ export SIMD_OPT=avx2
+ $ ./configure --enable-cuda ...
 ~~~
 
 
