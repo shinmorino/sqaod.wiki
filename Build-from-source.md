@@ -70,7 +70,7 @@ To build, run the following commands.
 $ apt-get install python-dev
 $ pip install numpy setuptools
 # at the top-level directory of sqaod.
-$ ./buid_py.sh
+$ ./build_py.sh
 ~~~
 
 The binary distribution is created in sqaod/sqaodpy/dist.<BR>
