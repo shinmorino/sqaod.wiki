@@ -53,6 +53,7 @@ The following options are available for the configure script.<BR>
 ~~~
 
 If you want to specify SIMD options, use SIMD_OPT env var.
+The default is 'sse2', and 'avx2' is the recommended option for Haswell and later.
 ~~~
  $ export SIMD_OPT=avx2
  $ ./configure --enable-cuda ...
