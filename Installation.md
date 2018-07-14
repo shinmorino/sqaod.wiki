@@ -4,7 +4,7 @@ If you want to CUDA-based solvers, you also need to install NVIDIA GPU driver an
 **Note:** Native libraries are provided only on Ubuntu 16.04.  If you are using other Linux distros, you need to build sqaod from sources.
 See wiki, [Build from source](https://github.com/shinmorino/sqaod/wiki/Build-from-source).
 
-## 1. Clean up previous installation
+### 1. Clean up previous installation
 
 If you already installed sqaod from source, you need to clean up native libraries.
 ~~~
