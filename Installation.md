@@ -1,5 +1,5 @@
-You need to install a native library and a python package to run sqaod solvers.
-I you use CUDA-based solvers, you also need to install NVIDIA GPU driver and an additional native library.
+You need to install a native library and a python package to run sqaod solvers.<BR>
+If you want to CUDA-based solvers, you also need to install NVIDIA GPU driver and an additional native library.
 
 **Note:** Native libraries are provided only on Ubuntu 16.04.  If you are using other Linux distros, you need to build sqaod from sources.
 See wiki, [Build from source](https://github.com/shinmorino/sqaod/wiki/Build-from-source).
@@ -81,7 +81,8 @@ $ python dense_graph_annealer.py
 
 ### 6. Using libraries of your choice.
 
- When installing libsqaodc package, sse2 and avx2 versions of native libraries are installed.  The default is the sse2 version.  To choose which version to enable, use update-alternative as shown below.
+ When installing libsqaodc package, sse2 and avx2 versions of native libraries are installed.  The default is the sse2 version.  With Haswell CPUs or later, avx2 version is the recommendation for better performance.<BR>
+To choose which version to enable, use update-alternative as shown below.
 
 ~~~
  $ sudo update-alternatives --config libsqaodc.so.0
