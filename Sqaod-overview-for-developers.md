@@ -48,7 +48,7 @@ Public interface of sqaod native library, declaring types, solver classes and fa
 This header (and included headers from <sqaodc/sqaodc.h>) only include system headers, thus it's portable, packaged as libsqaodc-dev.(deb|rpm).
 
 
-Following classes are provided:
+Following solver classes are provided:
 
 | solver class | algorithm | graph | device |
 |----|----|----|----|
@@ -63,14 +63,26 @@ Following classes are provided:
 | sqaod::cuda::DenseGraphBFSearcher | Brute force searcher | Dense graph | CUDA |
 | sqaod::cuda::BipartiteGraphBFSearcher | Brute force searcher | Bipartite graph | CUDA |
 
+
 #### native interface <sqaodc/sqaodc_native.h>
 
-Native interface for sqaod.  It also includes 3rd party libraries of eigen and CUB which are placed in src directory.
-By using this interface, developers are able to fully utilize sqaod.
+Native interface for sqaod.  It includes 3rd party libraries of eigen and CUB which are placed in sqaod source tree.
+By using this interface, developers are able to use functions not included in public interface.
 
 
 #### sqaod/common
 
-This directory includes types, basic classes and utility functions.
-Important classes are MatrixType<>, VectorType<>, ArrayType<>, which are implemented as templates.  These classes are implemented as C++ templates since sqaod provides fp64 and fp32 versions of solvers.  The fp32 version is my recommendation, while fp64 version is provided since 
+This directory includes typedefs, basic classes and utility functions.
+Frequently-used classes are MatrixType<>, VectorType<>.  These classes are implemented as C++ templates since sqaod provides fp64 and fp32 versions of solvers.
+Eigen is used for calculations of matrices and vectors.
+
+#### sqaod/cpu
+
+This directory includes native implementation of CPU-based solvers.  All classes are under the namespace of sqaod_cpu.
+It's parallelized by using OpenMP.  Eigen is used for calculations of matrices and vectors, and Dot_SIMD.cpp is implemented to provide accelerated dot calculations for SSE2 and AVX2.
+
+#### sqaod/cuda
+
+This directory includes native implementation of CUDA-based solvers.  All classes are under the namespace of sqaod_cuda.
+It's parallelized by using CUDA.
 
