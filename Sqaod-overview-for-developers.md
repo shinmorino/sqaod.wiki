@@ -48,11 +48,10 @@ Below is a simplified diagram of libsqaodc/libsqaodc_cuda, native libraries of s
 
 ![Python modules diagram](https://github.com/shinmorino/sqaod/blob/gh-pages/doc/lib_diagram.png)
 
-#### public interface <sqaodc/sqaodc.h>
+#### public interface [<sqaodc/sqaodc.h>](https://github.com/shinmorino/sqaod/blob/master/sqaodc/sqaodc.h)
 
 Public interface of sqaod native library, declaring types, solver classes and factory functions.
 This header (and included headers from <sqaodc/sqaodc.h>) only include system headers, thus it's portable.  Public interface headers are packaged as libsqaodc-devel.(deb|rpm).
-
 
 Following solver classes are provided:
 
@@ -72,7 +71,7 @@ Following solver classes are provided:
 As described for python modules, public interface provides CPU- and CUDA-based Formulas classes.<BR>
 All above classes are using MatrixType<>, VectorType<> and c++ scalars as parameters.<BR>
 Solver interfaces are defined as pure-virtual classes in [sqaodc/common/Solver.h](https://github.com/shinmorino/sqaod/blob/master/sqaodc/common/Solver.h).
-
+Solver interfaces, Matrix and Vector types are defined by using C++ templates, and float and double versions are implemented.
 
 #### native interface <sqaodc/sqaodc_native.h>
 
