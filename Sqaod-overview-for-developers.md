@@ -15,7 +15,10 @@ And each algorithm has 2 solvers for 2 graph types as shown below.
  * Dense graph
  * Bipartite graph
 So we have 4 solvers in each packages.
-For CPU- and GPU-based solvers, C-extensions are provided to invoke native libraries.  You can find the source code of these extensions under directories of sqaod/pyglue, sqaodpy/sqaod/cpu/src and sqaodpy/sqaod/cuda/src .
+
+Every package also have Formulas module, which does energy calculations for both QUBO and Ising model, and does QUBO-to-Hamiltonian conversions as well.
+
+For CPU- and GPU-based solvers, C-extensions are provided to invoke native libraries.  You can find the source code of these extensions under directories of sqaod/pyglue, sqaodpy/sqaod/cpu/src and sqaodpy/sqaod/cuda/src.
 
 ### Python packages
 
@@ -63,6 +66,9 @@ Following solver classes are provided:
 | sqaod::cuda::DenseGraphBFSearcher | Brute force searcher | Dense graph | CUDA |
 | sqaod::cuda::BipartiteGraphBFSearcher | Brute force searcher | Bipartite graph | CUDA |
 
+As described for python modules, public interface provides CPU- and CUDA-based Formulas classes.
+All above classes are using MatrixType<>, VectorType<> and c++ scalars as parameters.
+
 
 #### native interface <sqaodc/sqaodc_native.h>
 
@@ -84,5 +90,5 @@ It's parallelized by using OpenMP.  Eigen is used for calculations of matrices a
 #### sqaod/cuda
 
 This directory includes native implementation of CUDA-based solvers.  All classes are under the namespace of sqaod_cuda.
-It's parallelized by using CUDA.
+It's parallelized by using CUDA.  The cuBLAS and cuRAND are used for linear algebra and pseudo random number generation respectively. CUB is also used for collective primitives for brute force searchers.
 
