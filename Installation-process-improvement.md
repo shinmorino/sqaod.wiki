@@ -1,5 +1,3 @@
-## Installation process improvement
-
 Installation process is improved from Beta2 Update1.<BR>
 Before Beta2 Update1, one needs to compile sqaod from source if he does not use Ubuntu16.04 with python 3.5.  From Beta2 Update1, binary packages are released for Ubuntu and CentOS(RHEL), that enables one to install sqaod only with apt(or yum) and pip for popular distributions as shown below.<BR>
 
