@@ -14,7 +14,8 @@ For CentOS(RHEL), binary packages are released on CentOS 7.  As for CentOS 6, no
 ## Python versions
 
 Python C-extensions in sqaod are compatible with Python 2.7 and Python 3.3 or later.<BR>
-But before Beta2 Update1, binary wheel was provided only for Python 2.7 and 3.5.  From Beta2 Update1, binary wheel will be released for Python 2.7, 3.5, 3.6, 3.7.  For Python 3.3 and 3.4, c-extensions are automatically compiled during pip installation.
+But before Beta2 Update1, binary wheel was provided only for Python 2.7 and 3.5, so you need to build from source if you are using other versions of python.<BR>
+From Beta2 Update1, binary wheel will be released for Python 2.7, 3.5, 3.6, 3.7.  For Python 3.3 and 3.4, c-extensions are automatically compiled during pip installation.
 
 | Python ver | package in PyPI | status|
 |----|----|----|
