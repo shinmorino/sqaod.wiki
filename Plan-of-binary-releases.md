@@ -5,9 +5,9 @@ Before Beta2 Update1, one needs to compile sqaod from source if he does not use 
 
 | distro | version | CUDA version |
 |----|----|----|
-|Ubuntu | 16.04 | 9.0, 9.2 |
+|Ubuntu | 16.04LTS | 9.0, 9.2 |
 || 17.10 | 9.2 |
-|| 18.04 | waiting for CUDA release |
+|| 18.04LTS | waiting for CUDA release |
 |CentOS(RHEL) | 7 | 9.0, 9.2 |
 
 For Ubuntu, LTS release from 16.04 is supported.  Ubuntu 18.04 LTS is going to be supported as well, but we need to wait for official CUDA release.  For non-LTS releases, binary packages will be released only on the latest non-LTS release for which CUDA officially released.
