@@ -1,7 +1,7 @@
 ## Release history
 
 ### Packages for Beta2 Update 1 : 8, Sep 2018
-- Binary packages are going to be provided to Ubuntu and CentOS(RHEL).  Please refer to [Installation Process Improvement](https://github.com/shinmorino/sqaod/wiki/Installation-process-improvement)
+- Binary packages are going to be provided to Ubuntu and CentOS(RHEL).<BR>Please refer to [Installation Process Improvement](https://github.com/shinmorino/sqaod/wiki/Installation-process-improvement)
   - Debs for Ubuntu 16.04, 17.10 and RPMs for CentOS(RHEL) 7 have been prepared.
   - Packages are placed at  [gh-pages branch of repository](https://github.com/shinmorino/sqaod/tree/gh-pages/archive/sqaod-0.3.1-packages).
 
