@@ -1,7 +1,7 @@
 ## Welcome to the sqaod wiki!
 
-### Beta2 has been released (Jul 1th, 2018).
-Please visit the '[Release history](https://github.com/shinmorino/sqaod/wiki/Release-history)' page for beta2 changes and updates.
+### Beta2 Update 1 is going to be released (Sep 8th, 2018).
+Please visit the '[Release history](https://github.com/shinmorino/sqaod/wiki/Release-history)' page for changes and updates.
 
 ### Sqaod
 
