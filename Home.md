@@ -1,6 +1,11 @@
 ## Welcome to the sqaod wiki!
 
 ### Beta2 Update 1 is going to be released (Sep 8th, 2018).
+- Please refer to [Installation Process Improvement](https://github.com/shinmorino/sqaod/wiki/Installation-process-improvement)
+- Packages have been already built, and placed at [gh-pages branch of repository](https://github.com/shinmorino/sqaod/tree/gh-pages/archive/sqaod-0.3.1-packages).
+These packages are going to be added to repositories.
+- Ubuntu 16.04(CUDA 9.0, 9.2), 17.10(CUDA 9.2), CentOS(RHEL) 7 (CUDA 9.0, 9.2) are supported.
+
 Please visit the '[Release history](https://github.com/shinmorino/sqaod/wiki/Release-history)' page for changes and updates.
 
 ### Sqaod
