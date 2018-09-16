@@ -1,10 +1,19 @@
 ## Welcome to the sqaod wiki!
 
-### Beta2 Update 1 is going to be released (Sep 8th, 2018).
+### Beta2 Update 1 has been released (Sep 16th, 2018).
+- On Ubuntu 16.04 and **17.10(New)**, users are able to install sqaod by using apt and pip, without compiling source code.
+  - Apt repository for Ubuntu 16.04 has been updated to 0.3.1.
+  - Apt repository for Ubuntu 17.10 has been newly created, and available to install 0.3.1.
+  - Python binary packages(wheel) for Python 2.7, 3.5, 3.6, 3.7 have been uploaded to PyPI.  
+  - Integration of RPM repository is undergoing.  CentOS/RHEL 7 users need to download RPM packages from the link, [gh-pages branch of repository](https://github.com/shinmorino/sqaod/tree/gh-pages/archive/sqaod-0.3.1-packages)
+
+Beta2 Update 1 release is aiming at easier installation.  
 - Please refer to [Installation Process Improvement](https://github.com/shinmorino/sqaod/wiki/Installation-process-improvement)
-- Packages have been already built, and placed at [gh-pages branch of repository](https://github.com/shinmorino/sqaod/tree/gh-pages/archive/sqaod-0.3.1-packages).
-These packages are going to be added to repositories.
 - Ubuntu 16.04(CUDA 9.0, 9.2), 17.10(CUDA 9.2), CentOS(RHEL) 7 (CUDA 9.0, 9.2) are supported.
+
+#### Future plan
+- Version 1.0 release is planned after CUDA 10 release on Ubuntu 18.04.
+- Version 1.1 planning is undergoing.  Please file your requests to [Version 1.1 planning(Issue #55)]( https://github.com/shinmorino/sqaod/issues/55).
 
 Please visit the '[Release history](https://github.com/shinmorino/sqaod/wiki/Release-history)' page for changes and updates.
 
