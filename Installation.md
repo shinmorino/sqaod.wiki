@@ -52,8 +52,8 @@ sudo apt-get install libsqaodc
 Please run followings.
 
 ~~~
-curl -s -L https://shinmorino.github.io/sqaod/rpm/centos7/sqaod.repo > /etc/yum.repos.d/sqaod.repo
-yum install libsqaodc
+sudo curl -s -L https://shinmorino.github.io/sqaod/rpm/centos7/sqaod.repo > /etc/yum.repos.d/sqaod.repo
+sudo yum install libsqaodc
 ~~~
 <BR> 
 
