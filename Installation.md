@@ -60,64 +60,66 @@ If you want to run CUDA-based solvers, you need NVIDIA GPU and NVIDIA driver ins
 GPUs of compute capabiity 3.5 (2nd gen Kepler) or later is required. Recommendation is Maxwell(compute capability 5.0) or later.  Please visit [CUDA GPUs](https://developer.nvidia.com/cuda-gpus) to check compute capability of GPUs.
 
 #### Ubuntu 16.04/17.10
-To install NVIDIA driver, please visit [CUDA downloads](https://developer.nvidia.com/cuda-downloads), and download 'deb(network)' or 'deb(local)' package.<BR>
-After downloading the deb package, run the following commands.  Here, CUDA 9.1, deb(network) package is assumed.
+To install NVIDIA driver, run followings.
 ~~~
 echo 'deb http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1604/x86_64 /' | \
    sudo tee /etc/apt/sources.list.d/cuda.list
 sudo apt-key adv --fetch-keys http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1604/x86_64/7fa2af80.pub
 sudo apt-get update
-sudo apt--get install cuda-drivers
+sudo apt-get install cuda-drivers
 ~~~
 
-#### CentOS(RHEL) 7
-TBD
-
-### 4. Installing CUDA-based native libraries.
-
-#### Ubuntu 16.04/17.10
-After driver installation, run followings to install the CUDA-based native library.
+After driver installation, run followings to install CUDA-based native libraries.
 ~~~
 # install CUDA native library if you need CUDA-based solvers.
 sudo apt-get install libsqaodc-cuda-9-0
 ~~~
+##### Note: The name of CUDA library packages is formatted as "libsqaodc-cuda-<MajorVer>-<MinorVer>".  If you use CUDA 9.2-based native libraries, package name is libsqaodc-cuda-**9-2**.
+
 
 #### CentOS(RHEL) 7
-After driver installation, run followings to install the CUDA-based native library.
+To install NVIDIA driver, please visit [CUDA downloads](https://developer.nvidia.com/cuda-downloads), and download 'rpm(network)' or 'rpm(local)' package.<BR>
+After downloading a rpm package, run followings.  Here, CUDA 9.2, deb(network) package is assumed.
+~~~
+sudo rpm -i cuda-repo-rhel7-9.2.148-1.x86_64.rpm
+sudo yum install cuda-drivers
+~~~
+
+After driver installation, run followings to install CUDA-based native library.
 ~~~
 sudo yum install libsqaodc-cuda-9-0
 ~~~
 
-#### Note: libsqaodc-cuda packages are post-fixed by CUDA version.  If you use CUDA 9.2-based native libraries, package name is libsqaodc-cuda-**9-2**.
+##### Note: The name of CUDA library packages is formatted as "libsqaodc-cuda-<MajorVer>-<MinorVer>".  If you use CUDA 9.2-based native libraries, package name is libsqaodc-cuda-**9-2**.
 
-### 5. installing python package
+### 4. installing python package
 
 #### Python 2.7/3.5/3.6/3.7.
 To install sqaod python package, use pip as shown below.
 ~~~
 pip install -U sqaod
 ~~~
+(You can add '--global-option build_ext' to force recompile)
 
 #### Python 3.3/3.4 (and 3.8) (Not tested on 3.3/3.4, but should work.)
 
+Please install libsqaodc developer package.
+
 ##### Ubuntu
-Please install the developer package of libsqaodc.
 ~~~
-sudo apt-get install  libsqaodc-dev
+sudo apt-get install libsqaodc-dev
 ~~~
 ##### CentOS(RHEL) 7
-Please download the developer packages and install it with rpm command.
-- [libsqaodc-devel](https://github.com/shinmorino/sqaod/blob/gh-pages/archive/sqaod-0.3.1-packages/centos7/libsqaodc-devel-0.3.1-1.el7.x86_64.rpm)
 ~~~
-sudo rpm -Uvh libsqaodc-devel-0.3.1-1.el7.x86_64.rpm
+sudo yum install libsqaodc-devel
 ~~~
 
 ##### Pip installation
 ~~~
-pip install -U --global-option build_ext  sqaod
+pip install -U sqaod
 ~~~
 
-### 6. Running examples
+### 5. Running examples
 
 Python examples are in [sqaod/sqaodpy/examples](https://github.com/shinmorino/sqaod/tree/master/sqaodpy/example).  The below is an example to run dense graph annealer.
 
@@ -126,7 +128,7 @@ wget https://raw.githubusercontent.com/shinmorino/sqaod/master/sqaodpy/example/d
 python dense_graph_annealer.py
 ~~~
 
-### 7. Using libraries of your choice.
+### 6. Using libraries of your choice.
 
  When installing libsqaodc package, sse2 and avx2 versions of native libraries are installed.  The default is the **avx2 version**.  With Haswell CPUs or later, avx2 version is the recommendation for better performance.<BR>
 To choose which version to enable, use update-alternative as shown below.
@@ -144,5 +146,3 @@ To choose which version to enable, use update-alternative as shown below.
  
  Press <enter> to keep the current choice[*], or type selection number: 
 ~~~
-
-
