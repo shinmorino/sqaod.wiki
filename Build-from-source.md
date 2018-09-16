@@ -19,7 +19,7 @@ sudo apt--get install cuda-toolkit
 ### 2. Install dependencies 
 
 ~~~
-$ apt-get install automake autoconf libtool
+apt-get install automake autoconf libtool
 ~~~
 
 ### 3. Clone sqaod repository and external repositories.
@@ -44,19 +44,19 @@ make install
 
 Following options are available for configure script.<BR>
 ~~~
-  --enable-cuda<=cuda-prefix> : (default) false.<BR>
-    The default value of cuda-prefix is '/usr/local/cuda'.
-    If you want explicitly specify CUDA version, specify full path of CUDA toolkit dir.
-    Below is an example to specify CUDA 9.2.
+#  --enable-cuda<=cuda-prefix> : (default) false.<BR>
+#    The default value of cuda-prefix is '/usr/local/cuda'.
+#    If you want explicitly specify CUDA version, specify full path of CUDA toolkit dir.
+#    Below is an example to specify CUDA 9.2.
 
-    $ ./configure --enable-cuda=/usr/local/cuda-9.2
+./configure --enable-cuda=/usr/local/cuda-9.2
 ~~~
 
 If you want to specify SIMD options, use SIMD_OPT env var.
 The default is 'sse2', and 'avx2' is the recommended option for Haswell and later.
 ~~~
- $ export SIMD_OPT=avx2
- $ ./configure --enable-cuda ...
+export SIMD_OPT=avx2
+./configure --enable-cuda ...
 ~~~
 
 
@@ -76,5 +76,5 @@ pip install numpy setuptools
 The binary distribution is created in sqaod/sqaodpy/dist.<BR>
 To install, use pip.
 ~~~
-$ pip install sqaodpy/dist/sqaod-0.1.dev0-cp27-cp27mu-manylinux1_x86_64.whl
+pip install sqaodpy/dist/sqaod-0.1.dev0-cp27-cp27mu-manylinux1_x86_64.whl
 ~~~
