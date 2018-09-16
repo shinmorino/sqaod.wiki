@@ -6,7 +6,7 @@
   - **New:** Apt repository for Ubuntu 17.10 has been newly created, and available to install 0.3.1.
   - **New:** Rpm repository for CentOS(RHEL) 7 has been newly created, and available to install 0.3.1.
   - Python binary packages(wheel) for Python 2.7, 3.5, **3.6 , 3.7 (New)** have been uploaded to PyPI.
-  - **New:** For Ubuntu 16.04 and CentOS(RHEL) 7, CUDA 9.2 builds are added.
+  - **New:** CUDA 9.2 builds are available for Ubuntu 16.04 and CentOS(RHEL) 7, .
   - All package files are placed at [gh-pages branch of repository](https://github.com/shinmorino/sqaod/tree/gh-pages/archive/sqaod-0.3.1-packages).
 
 
