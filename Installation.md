@@ -25,7 +25,7 @@ sudo apt-get remove libsqaod
 sudo rm -f /etc/sources.list.d/sqaod.list
 ~~~
 
-<BR><BR>
+<BR>
 ### 2. Installing native libraries
 
 #### Ubuntu 16.04/17.10
@@ -56,7 +56,7 @@ curl -s -L https://shinmorino.github.io/sqaod/rpm/centos7/sqaod.repo > /etc/yum.
 yum install libsqaodc
 ~~~
 
-<BR><BR>
+<BR>
 ### 3. Installing NVIDIA Driver and the CUDA-based native library.
 If you want to run CUDA-based solvers, you need NVIDIA GPU and NVIDIA driver installed on your machine.<BR>
 GPUs of compute capabiity 3.5 (2nd gen Kepler) or later is required. Recommendation is Maxwell(compute capability 5.0) or later.  Please visit [CUDA GPUs](https://developer.nvidia.com/cuda-gpus) to check compute capability of GPUs.
@@ -93,7 +93,7 @@ sudo yum install libsqaodc-cuda-9-0
 
 ##### Note: The name of CUDA library packages is formatted as "libsqaodc-cuda-<MajorVer>-<MinorVer>".  If you use CUDA 9.2-based native libraries, package name is libsqaodc-cuda-**9-2**.
 
-<BR><BR>
+<BR>
 ### 4. installing python package
 
 #### Python 2.7/3.5/3.6/3.7.
@@ -121,7 +121,7 @@ sudo yum install libsqaodc-devel
 pip install -U sqaod
 ~~~
 
-<BR><BR>
+<BR>
 ### 5. Running examples
 
 Python examples are in [sqaod/sqaodpy/examples](https://github.com/shinmorino/sqaod/tree/master/sqaodpy/example).  The below is an example to run dense graph annealer.
@@ -131,7 +131,7 @@ wget https://raw.githubusercontent.com/shinmorino/sqaod/master/sqaodpy/example/d
 python dense_graph_annealer.py
 ~~~
 
-<BR><BR>
+<BR>
 ### 6. Using libraries of your choice.
 
  When installing libsqaodc package, sse2 and avx2 versions of native libraries are installed.  The default is the **avx2 version**.  With Haswell CPUs or later, avx2 version is the recommendation for better performance.<BR>
