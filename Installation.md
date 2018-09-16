@@ -106,7 +106,7 @@ To install sqaod python package, use pip as shown below.
 pip install -U sqaod
 ~~~
 
-#### (Not integrated yet) Python 3.3/3.4 (and 3.8)
+#### Python 3.3/3.4 (and 3.8) (Not tested on 3.3/3.4, but should work.)
 
 ##### Ubuntu
 Please install the developer package of libsqaodc.
@@ -150,5 +150,5 @@ To choose which version to enable, use update-alternative as shown below.
    1            /usr/lib/libsqaodc-avx2/libsqaodc.so.0   50        manual mode
    2            /usr/lib/libsqaodc-sse2/libsqaodc.so.0   20        manual mode
  
- Press <enter> to keep the current choice[*], or type selection number: 1
+ Press <enter> to keep the current choice[*], or type selection number: 
 ~~~
