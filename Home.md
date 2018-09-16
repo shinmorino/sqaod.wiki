@@ -5,7 +5,7 @@
   - Apt repository for Ubuntu 16.04 has been updated to 0.3.1.
   - Apt repository for Ubuntu 17.10 has been newly created, and available to install 0.3.1.
   - Python binary packages(wheel) for Python 2.7, 3.5, 3.6, 3.7 have been uploaded to PyPI.  
-  - Integration of RPM repository is undergoing.  CentOS/RHEL 7 users need to download RPM packages from the link, [gh-pages branch of repository](https://github.com/shinmorino/sqaod/tree/gh-pages/archive/sqaod-0.3.1-packages)
+  - Integration of RPM repository is undergoing.  CentOS/RHEL 7 users need to download RPM packages from the link, [gh-pages branch of repository](https://github.com/shinmorino/sqaod/tree/gh-pages/archive/sqaod-0.3.1-packages).
 
 Beta2 Update 1 release is aiming at easier installation.  
 - Please refer to [Installation Process Improvement](https://github.com/shinmorino/sqaod/wiki/Installation-process-improvement)
