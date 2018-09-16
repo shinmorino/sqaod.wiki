@@ -122,7 +122,7 @@ sudo rpm -Uvh libsqaodc-devel-0.3.1-1.el7.x86_64.rpm
 
 ##### Pip installation
 ~~~
-pip install -U sqaod
+pip install -U --global-option build_ext  sqaod
 ~~~
 
 ### 6. Running examples
