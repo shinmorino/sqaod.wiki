@@ -115,7 +115,7 @@ sudo apt-get install libsqaodc-dev
 sudo yum install libsqaodc-devel
 ~~~
 
-##### Pip installation
+After installation of the developer package, run pip to install sqaod.
 ~~~
 pip install -U sqaod
 ~~~
