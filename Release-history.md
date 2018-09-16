@@ -1,6 +1,6 @@
 ## Release history
 
-### Beta2Update 1(v0.3.1) has been released (Sep 16th, 2018).
+### Beta2 Update 1(v0.3.1) has been released (Sep 16th, 2018).
 - On Ubuntu 16.04 and **17.10(New)**, users are able to install sqaod by using apt and pip, without compiling source code.
   - Apt repository for Ubuntu 16.04 has been updated to 0.3.1.
   - Apt repository for Ubuntu 17.10 has been newly created, and available to install 0.3.1.
