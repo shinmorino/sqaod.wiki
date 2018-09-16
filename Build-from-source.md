@@ -7,13 +7,13 @@ But sqaod does not use distribution-specific features, thus, it should run on ot
 Please visit [CUDA downloads](https://developer.nvidia.com/cuda-downloads), and download 'deb(network)' or 'deb(local)' package.  The following is an example to install CUDA toolkit with the deb(network) package.<BR>
 This instruction is for CUDA 9.1, and **CUDA version 9.0 or later** is required.
 ~~~
- $ sudo dpkg -i cuda-repo-ubuntu1604_9.1.85-1_amd64.deb
- $ sudo apt-key adv --fetch-keys http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1604/x86_64/7fa2af80.pub
- $ sudo apt-get update
-  # installing full set of CUDA.
- $ sudo apt--get install cuda
- # or install cuda-toolkit only if you want to build sqoad on a PC without NVIDIA GPU(s).
- $ sudo apt--get install cuda-toolkit
+sudo dpkg -i cuda-repo-ubuntu1604_9.1.85-1_amd64.deb
+sudo apt-key adv --fetch-keys http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1604/x86_64/7fa2af80.pub
+sudo apt-get update
+# installing CUDA.
+sudo apt--get install cuda
+# or install cuda-toolkit only if you want to build sqoad on a PC without NVIDIA GPU(s).
+sudo apt--get install cuda-toolkit
 ~~~
 
 ### 2. Install dependencies 
@@ -26,9 +26,9 @@ $ apt-get install automake autoconf libtool
 
 Cloning sqaod repository and run the clone_3rdparty.sh script to clone eigen and cub.
 ~~~
-$ git clone https://shinmorino.github.com/sqaod.git
-$ cd sqaod
-$ ./clone_3rdparty.sh
+git clone https://shinmorino.github.com/sqaod.git
+cd sqaod
+./clone_3rdparty.sh
 ~~~
 
 ### 4. Configure and build.
@@ -36,20 +36,20 @@ $ ./clone_3rdparty.sh
 Run the instruction below.
 ~~~
 # at the top level directory of sqaod.
-$ ./autogen.sh  # installing build dependencies and generating build files with GNU autotools.
-$ ./configure --enable-cuda
-$ make
-$ make install
+./autogen.sh  # generating build files with GNU autotools.
+./configure --enable-cuda
+make
+make install
 ~~~
 
-The following options are available for the configure script.<BR>
+Following options are available for configure script.<BR>
 ~~~
   --enable-cuda<=cuda-prefix> : (default) false.<BR>
     The default value of cuda-prefix is '/usr/local/cuda'.
     If you want explicitly specify CUDA version, specify full path of CUDA toolkit dir.
-    Below is an example to specify CUDA 9.1.
+    Below is an example to specify CUDA 9.2.
 
-    $ ./configure --enable-cuda=/usr/local/cuda-9.1
+    $ ./configure --enable-cuda=/usr/local/cuda-9.2
 ~~~
 
 If you want to specify SIMD options, use SIMD_OPT env var.
@@ -67,10 +67,10 @@ The following instruction is for python 2.7.
 
 To build, run the following commands.
 ~~~
-$ apt-get install python-dev
-$ pip install numpy setuptools
+apt-get install python-dev
+pip install numpy setuptools
 # at the top-level directory of sqaod.
-$ ./build_py.sh
+./build_py.sh
 ~~~
 
 The binary distribution is created in sqaod/sqaodpy/dist.<BR>
