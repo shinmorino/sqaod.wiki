@@ -133,9 +133,9 @@ python dense_graph_annealer.py
 
 ### 6. Using libraries of your choice.
 
- When installing libsqaodc package, sse2 and avx2 versions of native libraries are installed.  From Beta2 Update1, default is the **avx2 version**.  With Haswell CPUs or later, avx2 version is the recommendation for better performance.<BR>
-To choose which version to enable, use update-alternative on Ubuntu or alternative on CentOS(RHEL).
-Below is an example to choose library on Ubuntu.
+ When installing libsqaodc package, sse2 and avx2 versions of native libraries are installed.  From Beta2 Update1, default is the **avx2 version**.  On Haswell CPUs or later, avx2 version is the recommendation for better performance.<BR>
+To choose which version to enable, use update-alternative on Ubuntu or alternative on CentOS(RHEL).<BR>
+Below is an example on Ubuntu.
 
 ~~~
  $ sudo update-alternatives --config libsqaodc.so.0
