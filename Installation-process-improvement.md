@@ -1,5 +1,4 @@
-Installation process is improved from Beta2 Update1.<BR>
-Before Beta2 Update1, one needs to compile sqaod from source if he does not use Ubuntu16.04 with python 3.5.  From Beta2 Update1, binary packages are released for Ubuntu and CentOS(RHEL), that enables one to install sqaod only with apt(or yum) and pip for popular distributions as shown below.<BR>
+From Beta2 Update1, binary packages for native backend libraries have been provided for Ubuntu 16.04/17.10 and CentOS(RHEL) 7.  You're able to install sqaod only with apt(or yum in future) and pip for popular distributions as shown below.<BR>
 
 | distro | version | CUDA version |
 |----|----|----|
@@ -15,7 +14,7 @@ For CentOS(RHEL), binary packages are released on CentOS 7.  As for CentOS 6, no
 
 Python C-extensions in sqaod are compatible with Python 2.7 and Python 3.3 or later.<BR>
 But before Beta2 Update1, binary wheel was provided only for Python 2.7 and 3.5, so you need to build from source if you are using other versions of python.<BR>
-From Beta2 Update1, binary wheel will be released for Python 2.7, 3.5, 3.6, 3.7.  For Python 3.3 and 3.4, c-extensions are automatically compiled during pip installation.
+From Beta2 Update1, binary wheel will be released for Python 2.7, 3.5, 3.6, 3.7.  For Python 3.3 and 3.4, c-extensions are automatically compiled during pip installation(not integrated yet).
 
 | Python ver | package in PyPI | status|
 |----|----|----|
