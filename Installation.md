@@ -17,9 +17,9 @@ find /usr/lib | grep libsqaodc | sudo xargs rm -f
 If you installed alpha versions (alpha1, alpha2) of libsqaod, uninstall them first, and remove apt-repository setting.
 ~~~
 # removing older packages if you installed.
-sudo apt-get remove libsqaod-cuda-9-0
-sudo apt-get remove libsqaod-avx2
-sudo apt-get remove libsqaod
+sudo apt-get remove libsqaodc-cuda-9-0
+sudo apt-get remove libsqaodc-avx2
+sudo apt-get remove libsqaodc
 
 # remove apt-repository setting.
 sudo rm -f /etc/sources.list.d/sqaod.list
@@ -67,7 +67,7 @@ To install NVIDIA driver, run followings.
 distribution=$(. /etc/os-release;echo $ID${VERSION_ID//.})
 echo "deb http://developer.download.nvidia.com/compute/cuda/repos/${distribution}/x86_64 /" | \
    sudo tee /etc/apt/sources.list.d/cuda.list
-sudo apt-key adv --fetch-keys http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1604/x86_64/7fa2af80.pub
+sudo apt-key adv --fetch-keys http://developer.download.nvidia.com/compute/cuda/repos/${distribution}/x86_64/7fa2af80.pub
 sudo apt-get update
 sudo apt-get install cuda-drivers
 ~~~
