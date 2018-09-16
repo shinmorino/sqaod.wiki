@@ -81,9 +81,11 @@ sudo apt-get install libsqaodc-cuda-9-0
 
 #### CentOS(RHEL) 7
 To install NVIDIA driver, please visit [CUDA downloads](https://developer.nvidia.com/cuda-downloads), and download 'rpm(network)' or 'rpm(local)' package.<BR>
-After downloading a rpm package, run followings.  Here, CUDA 9.2, deb(network) package is assumed.
+After downloading a rpm package, run followings.  (Please install dkms from [EPEL](https://fedoraproject.org/wiki/EPEL) before installing cuda-drivers.)<BR>
+Here, CUDA 9.2, deb(network) package is assumed.
 ~~~
 sudo rpm -i cuda-repo-rhel7-9.2.148-1.x86_64.rpm
+sudo yum clean all
 sudo yum install cuda-drivers
 ~~~
 
@@ -103,7 +105,7 @@ pip install -U sqaod
 ~~~
 (You can add '--global-option build_ext' to force recompile)
 
-#### Python 3.3/3.4 (and 3.8) (Not tested on 3.3/3.4, but should work.)
+#### Python 3.3/3.4 (Should work. Not tested.)
 
 Please install libsqaodc developer package.
 
