@@ -9,3 +9,6 @@
 - Simulated Quantum Annealing Can Be Exponentially Faster than Classical Simulated Annealing
   - Arxiv : https://arxiv.org/abs/1601.03030
   - Presentation : https://www.microsoft.com/en-us/research/wp-content/uploads/2017/09/2017-01-19-Session-VIIA-Elizabeth-Crosson.pdf
+
+- pathintegral-qmc
+  - https://github.com/hadsed/pathintegral-qmc
