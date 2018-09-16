@@ -1,9 +1,9 @@
-You need to install a native library and a python package to run sqaod solvers.<BR>
-If you want to CUDA-based solvers, you also need to install NVIDIA GPU driver and an additional native library.
+### Installation for Ubuntu 16.04/17.10 and CentOS(RHEL) 7
 
-**Note:** Native libraries are provided for Ubuntu 16.04/17.04 and CentOS(RHEL) 7.
-If you are using other Linux distros, you need to build sqaod from source.
-See wiki, [Build from source](https://github.com/shinmorino/sqaod/wiki/Build-from-source).
+Sqaod requires native libraries installed by using apt/yum, and a python package installed by pip.
+If you want to run CUDA-based solvers, installation of NVIDIA GPU driver and additional native libraries are required.
+
+If you are using other Linux distros **other than Ubuntu 16.04/17.10 and CentOS(RHEL) 7**, please visit [Build from source](https://github.com/shinmorino/sqaod/wiki/Build-from-source), and build from source code.
 <BR><BR>
 ### 1. Clean up previous installation
 
