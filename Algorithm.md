@@ -4,16 +4,18 @@
 
 | Algorithm | Py | CPU | GPU |
  ----       |----|---- |----
-| Naive     | x  | x   | -   |
-| Colored   | -  | x   | x   |
-| SA Naive  | x  | x   | x   |
+| Naive     | D  | x   | -   |
+| Colored   | -  | D   | D   |
+| SA Naive  | d  | d   | d   |
+D = default, d = default for m == 1.
 
 ### Bipartite graph
 
 | Algorithm  | Py | CPU | GPU |
  ----        |----|---- |----
-| Naive      | x  | x   | -   |
-| Colored    | -  | x   | x   |
-| SA Naive   | x  | x   | x   |
-| SA Colored | x  | x   | x   |
+| Naive      | D  | x   | -   |
+| Colored    | -  | D   | D   |
+| SA Naive   | d  | x   | x   |
+| SA Colored | x  | d   | d   |
+D = default, d = default for m == 1.
 
