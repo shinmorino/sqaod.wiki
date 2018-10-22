@@ -16,7 +16,7 @@ D = default, d = default for m == 1.
  ----        |----|---- |----
 | Naive      | D  | x   | -   |
 | Colored    | -  | D   | D   |
-| SA Naive   | d  | x   | x   |
+| SA Naive   | d  | x   | -   |
 | SA Colored | x  | d   | d   |
 
 D = default, d = default for m == 1.
