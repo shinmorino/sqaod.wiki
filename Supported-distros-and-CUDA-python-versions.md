@@ -1,4 +1,4 @@
-Sqaod version 1.0 provides binary packages for native backend libraries for Ubuntu 16.04/18.04 and CentOS(RHEL) 7.  
+Sqaod version 1.0 provides binary packages for native backend libraries with Ubuntu 16.04/18.04 and CentOS(RHEL) 7.  
 Here's a version matrix.
 
 | distro       | version   | CUDA version |
