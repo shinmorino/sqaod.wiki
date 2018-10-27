@@ -7,7 +7,7 @@ Here's a version matrix.
 |              | 18.04 LTS | 10.0         |
 | CentOS(RHEL) | 7         | 10.0         |
 
-#### Policy to supporting versions.
+#### Policy to support versions.
 1. For Ubuntu LTS, sqaod binary packages are released on Ubuntu 16.04 LTS or later.  Currently packages are released for Ubuntu 16.04/18.04.
 1. For Ubuntu non-LTS releases, sqaod binary packages will be released only on releases, <BR>
    (1) which is newer than the latest LTS (currently 18.04), <BR>
