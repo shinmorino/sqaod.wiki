@@ -1,5 +1,10 @@
 ## Release history
 
+### Version 1.0 Released (Oct. 28th, 2018)
+- All dense graph solvers and functions are able to accept upper/lower triangular matrices. [[#57]](https://github.com/shinmorino/sqaod/issues/57)
+- Simulated annealing algorithms (not simulated quantum annealing) have been implemented. It's automatically selected when n_trotters == 1. [[#59]](https://github.com/shinmorino/sqaod/issues/59)
+- Misc bug fixes.
+
 ### Beta2 Update 1(v0.3.1) has been released (Sep 16th, 2018).
 - On Ubuntu 16.04 and **17.10(New)**, users are able to install sqaod by using apt and pip, without compiling source code.
   - Apt repository for Ubuntu 16.04 has been updated to 0.3.1.
