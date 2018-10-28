@@ -1,9 +1,9 @@
-### Installation for Ubuntu 16.04/17.10 and CentOS(RHEL) 7
+### Installation for Ubuntu 16.04/18.04 and CentOS(RHEL) 7
 
 Sqaod requires native libraries installed by using apt/yum, and a python package installed by pip.
 If you want to run CUDA-based solvers, installation of NVIDIA GPU driver and additional native libraries are required.
 
-If you are using other Linux distros **other than Ubuntu 16.04/17.10 and CentOS(RHEL) 7**, please visit [Build from source](https://github.com/shinmorino/sqaod/wiki/Build-from-source), and build from source code.
+If you are using other Linux distros **other than Ubuntu 16.04/18.04 and CentOS(RHEL) 7**, please visit [Build from source](https://github.com/shinmorino/sqaod/wiki/Build-from-source), and build from source code.
 <BR><BR>
 ### 1. Clean up previous installation
 
@@ -28,7 +28,7 @@ sudo rm -f /etc/sources.list.d/sqaod.list
 
 ### 2. Installing native libraries
 
-#### Ubuntu 16.04/17.10
+#### Ubuntu 16.04/18.04
 Please run followings.
 ~~~
 sudo apt-get update
@@ -61,7 +61,7 @@ sudo yum install libsqaodc
 If you want to run CUDA-based solvers, you need NVIDIA GPU and NVIDIA driver installed on your machine.<BR>
 GPUs of compute capabiity 3.5 (2nd gen Kepler) or later is required. Recommendation is Maxwell(compute capability 5.0) or later.  Please visit [CUDA GPUs](https://developer.nvidia.com/cuda-gpus) to check compute capability of GPUs.
 
-#### Ubuntu 16.04/17.10
+#### Ubuntu 16.04/18.04
 To install NVIDIA driver, run followings.
 ~~~
 distribution=$(. /etc/os-release;echo $ID${VERSION_ID//.})
@@ -77,23 +77,23 @@ After driver installation, run followings to install CUDA-based native libraries
 # install CUDA native library if you need CUDA-based solvers.
 sudo apt-get install libsqaodc-cuda-9-0
 ~~~
-  -  Note: Names of CUDA library packages are formatted as "libsqaodc-cuda-\<MajorVer>-\<MinorVer>".  If you use CUDA 9.2-based native librariy, package name is libsqaodc-cuda-**9-2**.
+  -  Note1: Names of CUDA library packages are formatted as "libsqaodc-cuda-\<MajorVer>-\<MinorVer>".  If you use CUDA 10-0-based native librariy, package name is libsqaodc-cuda-**10-0**.  Please visit [Supported platforms and versions](https://github.com/shinmorino/sqaod/wiki/Supported-platforms-and-versions) for supported CUDA versions.
+  -  Note2: Beta2 Update1 for Ubuntu 16.04 had a package compiled with CUDA 9.2, but these are removed in Version 1.0.  If you installed libsqaodc-cuda-9-2, please move to libsqaodc-cuda-9-0 or libsqaodc-cuda-10-0.
 
 #### CentOS(RHEL) 7
 To install NVIDIA driver, please visit [CUDA downloads](https://developer.nvidia.com/cuda-downloads), and download 'rpm(network)' or 'rpm(local)' package.<BR>
 After downloading a rpm package, run followings.  (Please install dkms from [EPEL](https://fedoraproject.org/wiki/EPEL) before installing cuda-drivers.)<BR>
-Here, CUDA 9.2, deb(network) package is assumed.
+Here, CUDA 10.0, rpm(network) package is assumed.
 ~~~
-sudo rpm -i cuda-repo-rhel7-9.2.148-1.x86_64.rpm
+sudo rpm -i cuda-repo-rhel7-10.0.130-1.x86_64.rpm
 sudo yum clean all
 sudo yum install cuda-drivers
 ~~~
 
 After driver installation, run followings to install CUDA-based native library.
 ~~~
-sudo yum install libsqaodc-cuda-9-0
+sudo yum install libsqaodc-cuda-10-0
 ~~~
-  -  Note: Names of CUDA library packages are formatted as "libsqaodc-cuda-\<MajorVer>-\<MinorVer>".  If you use CUDA 9.2-based native librariy, package name is libsqaodc-cuda-**9-2**.
 <BR>
 
 ### 4. installing python package
