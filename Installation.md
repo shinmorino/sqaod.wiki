@@ -77,8 +77,8 @@ After driver installation, run followings to install CUDA-based native libraries
 # install CUDA native library if you need CUDA-based solvers.
 sudo apt-get install libsqaodc-cuda-9-0
 ~~~
-  -  Note1: Names of CUDA library packages are formatted as "libsqaodc-cuda-\<MajorVer>-\<MinorVer>".  If you use CUDA 10-0-based native librariy, package name is libsqaodc-cuda-**10-0**.  Please visit [Supported platforms and versions](https://github.com/shinmorino/sqaod/wiki/Supported-platforms-and-versions) for supported CUDA versions.
-  -  Note2: Beta2 Update1 for Ubuntu 16.04 had a package compiled with CUDA 9.2, but these are removed in Version 1.0.  If you installed libsqaodc-cuda-9-2, please move to libsqaodc-cuda-9-0 or libsqaodc-cuda-10-0.
+  -  Note1: Names of CUDA library packages are formatted as "libsqaodc-cuda-\<MajorVer>-\<MinorVer>".  If you use CUDA 10-0-based native librariy, package name is libsqaodc-cuda-**10-0**.  Please visit [Supported platforms and versions](https://github.com/shinmorino/sqaod/wiki/Supported-platforms-and-versions) to check supported CUDA versions.
+  -  Note2: Beta2 Update1 for Ubuntu 16.04 had a package compiled with CUDA 9.2, but these are removed in Version 1.0.  If you installed libsqaodc-cuda-9-2, please move to libsqaodc-cuda-9-0(only on Ubuntu 16.04) or libsqaodc-cuda-10-0.
 
 #### CentOS(RHEL) 7
 To install NVIDIA driver, please visit [CUDA downloads](https://developer.nvidia.com/cuda-downloads), and download 'rpm(network)' or 'rpm(local)' package.<BR>
@@ -141,14 +141,14 @@ To choose which version to enable, use update-alternative on Ubuntu or alternati
 Below is an example on Ubuntu.
 
 ~~~
- $ sudo update-alternatives --config libsqaodc.so.0
- There are 2 choices for the alternative libsqaodc.so.0 (providing /usr/lib/libsqaodc.so.0).
+ $ sudo update-alternatives --config libsqaodc.so.1
+ There are 2 choices for the alternative libsqaodc.so.1 (providing /usr/lib/libsqaodc.so.1).
 
    Selection    Path                                    Priority   Status
  ------------------------------------------------------------
- * 0            /usr/lib/libsqaodc-avx2/libsqaodc.so.0   50        auto mode
-   1            /usr/lib/libsqaodc-avx2/libsqaodc.so.0   50        manual mode
-   2            /usr/lib/libsqaodc-sse2/libsqaodc.so.0   20        manual mode
+ * 0            /usr/lib/libsqaodc-avx2/libsqaodc.so.1   50        auto mode
+   1            /usr/lib/libsqaodc-avx2/libsqaodc.so.1   50        manual mode
+   2            /usr/lib/libsqaodc-sse2/libsqaodc.so.1   20        manual mode
  
  Press <enter> to keep the current choice[*], or type selection number: 
 ~~~
