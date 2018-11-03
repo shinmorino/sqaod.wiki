@@ -3,6 +3,8 @@
 Sqaod is developed on Ubuntu 16.04, and the build instruction on this page is for Ubuntu 16.04.<BR>
 But sqaod does not use distribution-specific features, thus, it should run on other common Linux distributions.
 
+**Note:** Please checkout 1.0 branch if you intend to build sqaod 1.0.  Master branch is for 1.1 development.  
+
 ### 1. Install cuda-toolkit (If you need to run CUDA-based solvers.)
 Please visit [CUDA downloads](https://developer.nvidia.com/cuda-downloads), and download 'deb(network)' or 'deb(local)' package.  The following is an example to install CUDA toolkit with the deb(network) package.<BR>
 This instruction is for CUDA 9.1, and **CUDA version 9.0 or later** is required.
