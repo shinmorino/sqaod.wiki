@@ -1,21 +1,17 @@
 ## Welcome to the sqaod wiki!
 
-### Beta2 Update 1 has been released (Sep 16th, 2018).
-- On Ubuntu 16.04 and **17.10(New)**, users are able to install sqaod by using apt and pip, without compiling source code.
-  - Apt repository for Ubuntu 16.04 has been updated to 0.3.1.
-  - **New:** Apt repository for Ubuntu 17.10 has been newly created, and available to install 0.3.1.
-  - **New:** Rpm repository for CentOS(RHEL) 7 has been newly created, and available to install 0.3.1.
-  - Python binary packages(wheel) for Python 2.7, 3.5, **3.6 , 3.7 (New)** have been uploaded to PyPI.
-  - **New:** CUDA 9.2 builds are available for Ubuntu 16.04 and CentOS(RHEL) 7, .
-  - All package files are placed at [gh-pages branch of repository](https://github.com/shinmorino/sqaod/tree/gh-pages/archive/sqaod-0.3.1-packages).
+### Version 1.0.1 Released (2018/11/3)
+- [Documentation](https://shinmorino.github.io/sqaod/docs/1.0/) prepared.
+- Updated some version signatures that were not updated.
+- Only python packages have been updated to 1.0.1.  The deb/rpm packages stay 1.0.0.
 
-
-Beta2 Update 1 release is aiming at easier installation.  
-- Please refer to [Installation Process Improvement](https://github.com/shinmorino/sqaod/wiki/Installation-process-improvement)
-- Ubuntu 16.04(CUDA 9.0, 9.2), 17.10(CUDA 9.2), CentOS(RHEL) 7 (CUDA 9.0, 9.2) are supported.
+### Version 1.0 Released (Oct. 28th, 2018)
+- All dense graph solvers and functions are able to accept upper/lower triangular matrices. [[#57]](https://github.com/shinmorino/sqaod/issues/57)
+- Simulated annealing algorithms (not simulated quantum annealing) have been implemented. It's automatically selected when n_trotters == 1. [[#59]](https://github.com/shinmorino/sqaod/issues/59)
+- Ubuntu 16.04(CUDA 9.0, 10.0), 18.04(CUDA 10.0), CentOS(RHEL) 7 (CUDA 10.0) are supported.
+- Misc bug fixes.
 
 #### Future plan
-- Version 1.0 release is planned after CUDA 10 release on Ubuntu 18.04.
 - Version 1.1 planning is undergoing.  Please file your requests to [Version 1.1 planning(Issue #55)]( https://github.com/shinmorino/sqaod/issues/55).
 
 Please visit the '[Release history](https://github.com/shinmorino/sqaod/wiki/Release-history)' page for changes and updates.
