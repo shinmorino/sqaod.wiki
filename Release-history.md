@@ -1,5 +1,10 @@
 ## Release history
 
+### Version 1.0.1 Released (2018/11/3)
+- Documentation prepared.
+- Updated some version sinagures that were not updated.
+- Only python packages were updated to 1.0.1.  The deb/rpm packages stay 1.0.0.
+
 ### Version 1.0 Released (Oct. 28th, 2018)
 - All dense graph solvers and functions are able to accept upper/lower triangular matrices. [[#57]](https://github.com/shinmorino/sqaod/issues/57)
 - Simulated annealing algorithms (not simulated quantum annealing) have been implemented. It's automatically selected when n_trotters == 1. [[#59]](https://github.com/shinmorino/sqaod/issues/59)
