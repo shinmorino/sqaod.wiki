@@ -6,7 +6,7 @@ Sqoad comprises python modules and c++-based libraries.  You can run solvers fro
 
 Below is a diagram for python modules.  All python modules are included in sqaod package.
 
-![Python modules diagram](https://github.com/shinmorino/sqaod/blob/gh-pages/doc/py_diagram.png)
+![Python modules diagram](https://github.com/shinmorino/sqaod/blob/gh-pages/docs/figures/py_diagram.png)
 
 Packages of sqaod.py, sqaod.cpu and sqaod.cuda include solvers.  Each package include 4 solvers as shown below.
 The 2 algorithm have been implemented :
@@ -46,7 +46,7 @@ For CPU- and GPU-based solvers, C-extensions are provided to invoke native libra
 
 Below is a simplified diagram of libsqaodc/libsqaodc_cuda, native libraries of sqaod.
 
-![Python modules diagram](https://github.com/shinmorino/sqaod/blob/gh-pages/doc/lib_diagram.png)
+![Python modules diagram](https://github.com/shinmorino/sqaod/blob/gh-pages/docs/figures/lib_diagram.png)
 
 #### public interface [<sqaodc/sqaodc.h>](https://github.com/shinmorino/sqaod/blob/master/sqaodc/sqaodc.h)
 
