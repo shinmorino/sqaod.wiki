@@ -3,12 +3,12 @@
 ### Version 1.0.1 Released (2018/11/3)
 - [Documentation](https://shinmorino.github.io/sqaod/docs/1.0/) prepared.
 - Updated some version signatures that were not updated.
-- Only python packages have been updated to 1.0.1.  The deb/rpm packages stay 1.0.0.
+- This is an update for python packages. Deb/RPM packages stay 1.0.0.
 
 ### Version 1.0 Released (Oct. 28th, 2018)
 - All dense graph solvers and functions are able to accept upper/lower triangular matrices. [[#57]](https://github.com/shinmorino/sqaod/issues/57)
 - Simulated annealing algorithms (not simulated quantum annealing) have been implemented. It's automatically selected when n_trotters == 1. [[#59]](https://github.com/shinmorino/sqaod/issues/59)
-- Ubuntu 16.04(CUDA 9.0, 10.0), 18.04(CUDA 10.0), CentOS(RHEL) 7 (CUDA 10.0) are supported.
+- Ubuntu 16.04(CUDA 9.0, 10.0), 18.04(CUDA 10.0), CentOS(RHEL) 7 (CUDA 10.0) are supported.  See [Supported platform and version](https://github.com/shinmorino/sqaod/wiki/Supported-platforms-and-versions).
 - Misc bug fixes.
 
 #### Future plan
