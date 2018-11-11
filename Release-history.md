@@ -1,5 +1,14 @@
 ## Release history
 
+### Version 1.0.2 Released (2018/11/11)
+- getSystemE() is added to solvers to calculate system energy during annealing.
+- sqaod.algorithm.sa_default is added to select default SA algorithms in annealers.
+- calculate_E() and make_solutions() are not required to get QUBO energy and solutions.  These functions are for caching energies and solutions.
+- Python solvers return copies of objects.
+- Fix: anneal_one_step() for SA algorithm did not work, since parameters are not correctly passed.
+- Fix: QUBO energy was not correctly calculated and beta was not correctly applied in SQA algorithms.
+- Fix: symmetrize() was not correctly handled.
+
 ### Version 1.0.1 Released (2018/11/3)
 - Documentation prepared.
 - Updated some version sinagures that were not updated.
