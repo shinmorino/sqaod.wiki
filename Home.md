@@ -2,15 +2,15 @@
 
 ### Version 1.0.2 Released (2018/11/11)
 Version 1.0.2 includes miscellaneous bug fixes, which affect annealing behavior. 
-Please update to 1.0.2, if you're using older versions.
+Please update to 1.0.2 if you're using older versions.
 
-- getSystemE() is added to solvers to calculate system energy during annealing. [#60]
-- sqaod.algorithm.sa_default is added to select default SA algorithms in annealers. [#61]
-- calculate_E() and make_solutions() are not required to get QUBO energy and solutions.  These functions are for caching energies and solutions. [#63]
-- Python solvers return copies of objects.[#62]
-- Fix: anneal_one_step() for SA algorithm did not work, since parameters are not correctly passed. [#65]
-- Fix: QUBO energy was not correctly calculated and beta was not correctly applied in SQA algorithms. [#64]
-- Fix: symmetrize() was not correctly handled. [#66]
+- getSystemE() is added to solvers to calculate system energy during annealing. [[#60]](https://github.com/shinmorino/sqaod/issues/60)
+- sqaod.algorithm.sa_default is added to select default SA algorithms in annealers. [[#61]](https://github.com/shinmorino/sqaod/issues/61)
+- calculate_E() and make_solutions() are not required to get QUBO energy and solutions.  These functions are for caching energies and solutions. [[#63]](https://github.com/shinmorino/sqaod/issues/63)
+- Python solvers return copies of objects.[[#62]](https://github.com/shinmorino/sqaod/issues/62)
+- Fix: anneal_one_step() for SA algorithm did not work, since parameters are not correctly passed. [[#65]](https://github.com/shinmorino/sqaod/issues/65)
+- Fix: QUBO energy was not correctly calculated and beta was not correctly applied in SQA algorithms. [[#64]](https://github.com/shinmorino/sqaod/issues/64)
+- Fix: symmetrize() was not correctly handled. [[#66]](https://github.com/shinmorino/sqaod/issues/66)
 
 #### Future plan
 - Version 1.1 planning is undergoing.  Please file your requests to [Version 1.1 planning(Issue #55)]( https://github.com/shinmorino/sqaod/issues/55).
