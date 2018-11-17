@@ -1,6 +1,12 @@
 ## Welcome to the sqaod wiki!
 
-### Version 1.0.2 Released (2018/11/11)
+### Version 1.0.3 Released (2018/11/17)
+Version 1.0.3 includes one bug fix that was not fixed in 1.0.2.
+Please update to 1.0.3 if you're using older versions.
+- Fix: QUBO energy was not correctly calculated and in SA algorithms in CUDA-based solver.
+- This version is only for deb and rpm packages. Python packages stay at 1.0.2.
+
+### Version 1.0.2 (2018/11/11)
 Version 1.0.2 includes miscellaneous bug fixes, which affect annealing behavior. 
 Please update to 1.0.2 if you're using older versions.
 
