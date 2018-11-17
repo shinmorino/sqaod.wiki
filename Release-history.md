@@ -1,5 +1,9 @@
 ## Release history
 
+### Version 1.0.3 (2018/11/17)
+- Fix: QUBO energy was not correctly calculated and in SA algorithms in CUDA-based solver.
+- This version is only for deb and rpm packages.  Python packages stay at 1.0.2.
+
 ### Version 1.0.2 (2018/11/11)
 - getSystemE() is added to solvers to calculate system energy during annealing. [#60]
 - sqaod.algorithm.sa_default is added to select default SA algorithms in annealers. [#61]
