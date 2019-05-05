@@ -1,4 +1,14 @@
-## Welcome to the sqaod wiki!
+## Welcome to sqaod wiki!
+
+### Sqaod
+
+Sqaod is a collection of solvers for simulated quantum annealing, providing a high-performance and stable implementation.
+This package is intended for researchers and engineers to explore various problems on quantum computing with conventional workstations and servers. Sqaod is also available for deployment in commercial use-cases.
+
+Here's a list of useful links for starters:
+- [Installation](https://github.com/shinmorino/sqaod/wiki/Installation)
+- [sqaod documentation](https://shinmorino.github.io/sqaod/docs/1.0)
+- [sqaod/sqaodpy/examples](https://github.com/shinmorino/sqaod/tree/master/sqaodpy/example)
 
 ### Version 1.0.3 Released (2018/11/17)
 Version 1.0.3 includes one bug fix that was not fixed in 1.0.2.
@@ -22,11 +32,6 @@ Please update to 1.0.2 if you're using older versions.
 - Version 1.1 planning is undergoing.  Please file your requests to [Version 1.1 planning(Issue #55)]( https://github.com/shinmorino/sqaod/issues/55).
 
 Please visit the '[Release history](https://github.com/shinmorino/sqaod/wiki/Release-history)' page for changes and updates.
-
-### Sqaod
-
-Sqaod is a collection of sovlers for simulated quantum annealing, providing a high-performance and stable implementation.
-This package is intended for researchers and engineers to explore various problems on quantum computing with conventional workstations and servers. Sqaod is also available for deployment in commercial use-cases.
 
 ### Features
 Solving annealing problems with simple mathematical definitions.
