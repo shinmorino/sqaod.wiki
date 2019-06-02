@@ -58,7 +58,7 @@ sudo yum install libsqaodc
 <BR> 
 
 ### 3. Installing NVIDIA Driver and the CUDA-based native library.
-If you want to run CUDA-based solvers, you need NVIDIA GPU and NVIDIA driver installed on your machine.<BR>
+If you want to run CUDA-based solvers, you should have NVIDIA GPU and NVIDIA driver installed on your machine.<BR>
 GPUs of compute capabiity 3.5 (2nd gen Kepler) or later is required. Recommendation is Maxwell(compute capability 5.0) or later.  Please visit [CUDA GPUs](https://developer.nvidia.com/cuda-gpus) to check compute capability of GPUs.
 
 #### Ubuntu 16.04/18.04
@@ -136,8 +136,8 @@ python dense_graph_annealer.py
 
 ### 6. Using libraries of your choice.
 
- When installing libsqaodc package, sse2 and avx2 versions of native libraries are installed.  From Beta2 Update1, default is the **avx2 version**.  On Haswell CPUs or later, avx2 version is the recommendation for better performance.<BR>
-To choose which version to enable, use update-alternative on Ubuntu or alternative on CentOS(RHEL).<BR>
+ Sqaod has sse2 and avx2 versions of native libraries.  From Beta2 Update1, default is **avx2 version**.  On Haswell CPUs or later, avx2 version is the recommendation for better performance.<BR>
+To switch ther version, please use update-alternative on Ubuntu or alternative on CentOS(RHEL).<BR>
 Below is an example on Ubuntu.
 
 ~~~
